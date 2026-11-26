@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #fce7f3);
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #4338ca;
+    margin-bottom: 25px;
+}
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    width: min(90vw, 550px);
+    aspect-ratio: 1;
+    border: 4px solid #4338ca;
+    background: white;
+}
+
+.cell {
+    border: 1px solid #adccf5;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    background: #f5f9f7;
+}
+
+.cell:nth-child(even) {
+    background: #bbf7d0;
+}
+
+.cell.snake {
+    background: #fecaca;
+}
+
+.cell.ladder {
+    background: #bfdbfe;
+}
+
+.tokens {
+    display: flex;
+    gap: 2px;
+}
+
+.token {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.red {
+    background: #ef4444;
+}
+
+.blue {
+    background: #2563eb;
+}
+
+.controls {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #0002;
+    width: 250px;
+}
+
+.controls h2 {
+    color: #4338ca;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+#dice {
+    font-size: 55px;
+    margin: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin: 6px 0;
+    border: none;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3730a3;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#resetBtn {
+    background: #64748b;
+}
+
+#message {
+    margin: 15px 0;
+    color: #334155;
+    font-size: 14px;
+    min-height: 35px;
+}
+
+.player-info {
+    text-align: left;
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .game-container {
+        gap: 20px;
+    }
+
+    .controls {
+        width: min(90vw, 350px);
+    }
+
+    .cell {
+        padding: 1px;
+        font-size: 9px;
+    }
+
+    .token {
+        width: 8px;
+        height: 8px;
+    }
+}

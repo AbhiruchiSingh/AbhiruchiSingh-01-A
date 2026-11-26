@@ -1,0 +1,43 @@
+body {
+    font-family: Arial;
+    background-color: #eaf2f8;
+    text-align: center;
+}
+
+.container {
+    width: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+input {
+    padding: 10px;
+    width: 60%;
+}
+
+button {
+    padding: 10px;
+    margin: 3px;
+    cursor: pointer;
+}
+
+li {
+    list-style: none;
+    background: #eee;
+    padding: 10px;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.task {
+    flex: 1;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
